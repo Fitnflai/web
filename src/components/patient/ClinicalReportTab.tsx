@@ -117,9 +117,9 @@ const ReportPageHeader: React.FC<{
   <div className="bg-[#141414] text-white px-7 py-4 border-b-[3px] border-[#E8622A] flex items-center justify-between gap-4">
     <div className="flex items-center gap-3">
       <img
-        src="/images/logo.png"
+        src="/favicon.png"
         alt="Fitnflai"
-        className={cn('object-contain', compact ? 'h-6 w-6' : 'h-8 w-8')}
+        className={cn('object-contain shrink-0', compact ? 'h-6 w-6' : 'h-8 w-8')}
         onError={(e) => {
           (e.currentTarget as HTMLImageElement).style.display = 'none';
         }}
