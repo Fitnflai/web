@@ -1023,7 +1023,72 @@ export const usersService = {
     }
     const { data } = await apiClient.post(`/admin/profesionales/reasignar-paciente`, { fromSpecialistId, toSpecialistId, patientName });
     return data;
+  },
+  updateInformeEvaluacion: async (
+    idReporte: string,
+    payload: UpdateInformeEvaluacionPayload
+  ): Promise<any> => {
+    const { data } = await apiClient.patch(
+      `/specialist/specialist/pacientes/reporte/${idReporte}/editar-informe-evaluacion`,
+      payload
+    );
+    return data;
   }
+}
+
+export interface InformeEvaluacionMolestia {
+  zona: string;
+  tipo: string;
+  veces: number;
+  max_eva: number;
+}
+
+export interface InformeEvaluacionSiguientePaso {
+  fecha: string;
+  titulo: string;
+  descripcion: string;
+}
+
+export interface UpdateInformeEvaluacionPayload {
+  peso_actual_kg: number;
+  imc: number;
+  kg_faltantes: number;
+  ritmo_actual_semanas: number;
+  ritmo_actual_kg_sem: number;
+  ritmo_seguro_min_kg: number;
+  ritmo_seguro_max_kg: number;
+
+  resistencia_vo2: number;
+  fuerza_piernas: number;
+  fuerza_brazos: number;
+  cintura_cm: number;
+  constancia_pct: number;
+  molestias_max_eva: number;
+
+  energia_kcal: number;
+  energia_min_kcal: number;
+  proteina_min_g: number;
+  proteina_max_g: number;
+  carbohidratos_min_g: number;
+  carbohidratos_max_g: number;
+  agua_litros: number;
+
+  grasa_corporal_pct: number;
+  equipo_bioimpedancia: string;
+
+  molestias_lista: InformeEvaluacionMolestia[];
+  cuestionario_salud_msg: string;
+  senales_alarma_msg: string;
+
+  sesiones_hechas: number;
+  sesiones_programadas: number;
+  tiempo_entrenado_min: number;
+
+  siguientes_pasos: InformeEvaluacionSiguientePaso[];
+
+  observaciones_especialista: string;
+  nombre_especialista_firma: string;
+  fecha_firma: string;
 }
 
 // Profile Service Interfaces
