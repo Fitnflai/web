@@ -14,6 +14,7 @@ import { AgendaPage }          from '@/views/shared/AgendaPage'
 import { LandingPage }         from '@/views/LandingPage'
 import { PoliticaPrivacidadPage } from '@/views/PoliticaPrivacidadPage'
 import { TerminosCondicionesPage } from '@/views/TerminosCondicionesPage'
+import { EliminarCuentaPage } from '@/views/EliminarCuentaPage'
 
 import { DashboardEspecialista } from '@/views/specialist/DashboardEspecialista'
 import { MisPacientesPage }      from '@/views/specialist/MisPacientesPage'
@@ -59,6 +60,7 @@ export function AdminApp() {
     case 'landing':         return <LandingPage />
     case 'politica-privacidad': return <PoliticaPrivacidadPage />
     case 'terminos-condiciones': return <TerminosCondicionesPage />
+    case 'eliminar-cuenta':     return <EliminarCuentaPage />
     default:                return <DashboardPage />
   }
 }

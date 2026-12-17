@@ -67,6 +67,12 @@ export function Footer() {
             >
               {isSpanish ? 'Política de Privacidad' : 'Privacy Policy'}
             </button>
+            <button
+              onClick={() => navigate('/eliminar-cuenta')}
+              className="text-gray-400 hover:text-orange-400 transition cursor-pointer font-semibold"
+            >
+              {isSpanish ? 'Eliminar cuenta' : 'Delete Account'}
+            </button>
           </div>
         </div>
       </div>

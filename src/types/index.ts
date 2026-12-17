@@ -251,7 +251,7 @@ export interface DashboardStats {
 // ─── UI helpers ───────────────────────────────────────────────────
 export type BadgeVariant = 'green' | 'orange' | 'blue' | 'yellow' | 'red' | 'purple' | 'muted'
 export type NavPage =
-  | 'landing' | 'politica-privacidad' | 'terminos-condiciones' | 'dashboard' | 'usuarios' | 'pacientes' | 'profesionales'
+  | 'landing' | 'politica-privacidad' | 'terminos-condiciones' | 'eliminar-cuenta' | 'dashboard' | 'usuarios' | 'pacientes' | 'profesionales'
   | 'membresias' | 'notificaciones' | 'configuracion' | 'agenda'
   | 'usuario-detalle' | 'paciente-detalle' | 'prof-detalle'
   | 'dashboard-especialista' | 'mis-pacientes' | 'perfil-especialista'

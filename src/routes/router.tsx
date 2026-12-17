@@ -26,6 +26,7 @@ const CoachesPage = lazy(() => import('@/views/CoachesPage').then((m) => ({ defa
 const PlanDetailPage = lazy(() => import('@/views/PlanDetailPage').then((m) => ({ default: m.PlanDetailPage })))
 const PoliticaPrivacidadPage = lazy(() => import('@/views/PoliticaPrivacidadPage').then((m) => ({ default: m.PoliticaPrivacidadPage })))
 const TerminosCondicionesPage = lazy(() => import('@/views/TerminosCondicionesPage').then((m) => ({ default: m.TerminosCondicionesPage })))
+const EliminarCuentaPage = lazy(() => import('@/views/EliminarCuentaPage').then((m) => ({ default: m.EliminarCuentaPage })))
 const DownloadPage = lazy(() => import('@/views/DownloadPage').then((m) => ({ default: m.DownloadPage })))
 const BlogPage = lazy(() => import('@/views/BlogPage').then((m) => ({ default: m.BlogPage })))
 const BlogPostDetailPage = lazy(() => import('@/views/BlogPostDetailPage').then((m) => ({ default: m.BlogPostDetailPage })))
@@ -63,6 +64,10 @@ export const router = createBrowserRouter([
   {
     path: '/terminos-condiciones',
     element: withSuspense(TerminosCondicionesPage),
+  },
+  {
+    path: '/eliminar-cuenta',
+    element: withSuspense(EliminarCuentaPage),
   },
   {
     path: '/descargar',
